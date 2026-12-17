@@ -13,25 +13,28 @@ export const metadata: Metadata = {
 
 const career = [
   {
-    date: "02/2025 - Present",
-    title: "Senior Product Manager",
-    company: "Northwestern Mutual",
-    description:
-      "Leading 0-to-1 development of an enterprise AI platform that turns recorded Zoom meetings into AI-generated case notes, client follow-up emails, and structured data for planning applications. Reached 73% of ~25,000 eligible financial professionals within 6 months, cut documentation time from 1.5-2 hours to about 30 minutes per meeting, and raised data completeness from about 25% to about 40% of 300+ fields.",
-  },
-  {
-    date: "03/2024 - 02/2025",
-    title: "Product Manager III",
-    company: "Northwestern Mutual",
-    description:
-      "Led discovery and development of a held-away-assets feature to eliminate manual data re-entry across applications. Ran discovery with ~20 advisors that shaped the roadmap and directly informed the fact-extraction workflow that later reached 73% adoption.",
-  },
-  {
-    date: "09/2022 - 03/2024",
-    title: "Product Manager II",
-    company: "Northwestern Mutual",
-    description:
-      "Owned vision, strategy, roadmap, and KPIs for the digital factfinding application, a B2B2C product used across the advisor and client planning workflow. Grew advisor usage from 24% to 52%, reaching 100% digital market share, by prioritizing the backlog around the adoption levers that moved usage.",
+    date: "09/2022 - Present",
+    title: "Northwestern Mutual",
+    roles: [
+      {
+        date: "02/2025 - Present",
+        title: "Senior Product Manager",
+        description:
+          "Leading 0-to-1 development of an enterprise AI platform that turns recorded Zoom meetings into AI-generated case notes, client follow-up emails, and structured data for planning applications. Reached 73% of ~25,000 eligible financial professionals within 6 months, cut documentation time from 1.5-2 hours to about 30 minutes per meeting, and raised data completeness from about 25% to about 40% of 300+ fields.",
+      },
+      {
+        date: "03/2024 - 02/2025",
+        title: "Product Manager III",
+        description:
+          "Led discovery and development of a held-away-assets feature to eliminate manual data re-entry across applications. Ran discovery with ~20 advisors that shaped the roadmap and directly informed the fact-extraction workflow that later reached 73% adoption.",
+      },
+      {
+        date: "09/2022 - 03/2024",
+        title: "Product Manager II",
+        description:
+          "Owned vision, strategy, roadmap, and KPIs for the digital factfinding application, a B2B2C product used across the advisor and client planning workflow. Grew advisor usage from 24% to 52%, reaching 100% digital market share, by prioritizing the backlog around the adoption levers that moved usage.",
+      },
+    ],
   },
   {
     date: "06/2021 - 09/2022",
