@@ -43,7 +43,7 @@ export function CaseStudyLayout({
                 {company} &middot; {role} &middot; {date}
               </span>
             </div>
-            <h1 className="text-4xl sm:text-5xl font-bold text-foreground leading-tight">
+            <h1 className="font-serif text-4xl sm:text-5xl font-semibold text-foreground leading-tight">
               {title}
             </h1>
           </HeroReveal>
