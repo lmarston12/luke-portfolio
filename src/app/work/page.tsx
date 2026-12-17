@@ -21,7 +21,7 @@ export default function WorkPage() {
     <section className="py-16">
       <Container>
         <FadeIn>
-          <h1 className="text-3xl sm:text-4xl font-bold text-foreground mb-3">
+          <h1 className="font-serif text-3xl sm:text-4xl font-semibold text-foreground mb-3">
             Work
           </h1>
           <p className="text-text-secondary mb-12 max-w-[600px]">
@@ -31,7 +31,7 @@ export default function WorkPage() {
         </FadeIn>
         <StaggerChildren className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {caseStudies.map((study) => (
-            <StaggerItem key={study.slug}>
+            <StaggerItem key={study.slug} className="h-full">
               <CaseStudyCard {...study} />
             </StaggerItem>
           ))}

@@ -29,7 +29,7 @@ export function CountUpMetric({ value, label }: CountUpMetricProps) {
 
   // Run the count-up exactly once after the card enters view.
   // Guarded by hasAnimated so parent re-renders (which can change
-  // effect deps) don't restart the animation from 0 — the original bug.
+  // effect deps) don't restart the animation from 0, the original bug.
   useEffect(() => {
     if (!isInView || !parsed || hasAnimated.current) return;
     hasAnimated.current = true;

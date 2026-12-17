@@ -13,6 +13,7 @@ export interface CaseStudyMeta {
   category: string;
   summary: string;
   metrics: { value: string; label: string }[];
+  cardMetrics?: { value: string; label: string }[];
   featured: boolean;
   order: number;
 }
