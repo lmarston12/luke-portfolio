@@ -54,7 +54,7 @@ export default function AboutPage() {
     <section className="py-16">
       <Container width="narrow">
         <HeroReveal>
-          <h1 className="text-3xl sm:text-4xl font-bold text-foreground mb-8">
+          <h1 className="font-serif text-3xl sm:text-4xl font-semibold text-foreground mb-8">
             About
           </h1>
         </HeroReveal>
@@ -66,7 +66,7 @@ export default function AboutPage() {
                 I&apos;m a Senior Product Manager in New York building AI-powered
                 products in financial services. Right now I lead an enterprise AI
                 platform at Northwestern Mutual that automates how financial
-                advisors document client meetings — from Zoom recordings to
+                advisors document client meetings, from Zoom recordings to
                 structured data that feeds directly into planning systems.
               </p>
               <p>
