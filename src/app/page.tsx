@@ -71,8 +71,8 @@ export default function HomePage() {
                 <span className="font-semibold text-accent">73%</span> advisor
                 adoption in 6 months
                 <span className="mx-2">&middot;</span>
-                <span className="font-semibold text-accent">80%</span> less
-                documentation time
+                <span className="font-semibold text-accent">~30 min</span>{" "}
+                documentation per meeting, down from 1.5-2 hours
                 <span className="mx-2">&middot;</span>
                 <span className="font-semibold text-accent">96%</span> user
                 satisfaction
@@ -91,14 +91,6 @@ export default function HomePage() {
                   className="rounded-full border border-border bg-surface px-6 py-3 text-sm font-medium text-foreground hover:border-foreground transition-colors"
                 >
                   Get in touch
-                </a>
-                <a
-                  href={site.resume}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-3 py-3 text-sm font-medium text-text-secondary hover:text-foreground transition-colors"
-                >
-                  Resume
                 </a>
                 <span className="hidden sm:block h-5 w-px bg-border mx-1" />
                 <SocialIcons />

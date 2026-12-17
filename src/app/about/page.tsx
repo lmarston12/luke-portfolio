@@ -13,39 +13,46 @@ export const metadata: Metadata = {
 
 const career = [
   {
-    date: "2024 - Present",
+    date: "02/2025 - Present",
     title: "Senior Product Manager",
     company: "Northwestern Mutual",
     description:
-      "Leading 0-to-1 development of an enterprise AI platform that automates advisor workflows through Zoom integrations, AI-generated meeting notes, and structured data extraction. Drove adoption to 73% of eligible advisors within 6 months.",
+      "Leading 0-to-1 development of an enterprise AI platform that turns recorded Zoom meetings into AI-generated case notes, client follow-up emails, and structured data for planning applications. Reached 73% of ~25,000 eligible financial professionals within 6 months, cut documentation time from 1.5-2 hours to about 30 minutes per meeting, and raised data completeness from about 25% to about 40% of 300+ fields.",
   },
   {
-    date: "2022 - 2024",
+    date: "03/2024 - 02/2025",
     title: "Product Manager III",
     company: "Northwestern Mutual",
     description:
-      "Led B2B2C product experiences in financial planning. Grew advisor tool usage from 24% to 52% through user research, experimentation, and cross-functional alignment.",
+      "Led discovery and development of a held-away-assets feature to eliminate manual data re-entry across applications. Ran discovery with ~20 advisors that shaped the roadmap and directly informed the fact-extraction workflow that later reached 73% adoption.",
   },
   {
-    date: "2021 - 2022",
+    date: "09/2022 - 03/2024",
+    title: "Product Manager II",
+    company: "Northwestern Mutual",
+    description:
+      "Owned vision, strategy, roadmap, and KPIs for the digital factfinding application, a B2B2C product used across the advisor and client planning workflow. Grew advisor usage from 24% to 52%, reaching 100% digital market share, by prioritizing the backlog around the adoption levers that moved usage.",
+  },
+  {
+    date: "06/2021 - 09/2022",
     title: "Product Manager, Data",
     company: "EXL Service",
     description:
-      "Built cloud-based data integration products and BI dashboards for financial services clients. Reduced data ingestion time by 15% across multiple ERP systems.",
+      "Built a data integration product on modern cloud technologies that connects to client ERP systems, standardizing data extraction and cutting ingestion time by 15%. Led business intelligence dashboards for finance KPIs and built stakeholder consensus that increased daily users by 10%.",
   },
   {
-    date: "2020 - 2021",
+    date: "07/2020 - 06/2021",
     title: "Product Analyst",
     company: "Icario Health",
     description:
-      "Led internal product tooling for a B2B healthcare technology company. Ran an A/B test that increased survey completion by 5x, preserving a key enterprise client relationship.",
+      "Led internal product tooling for a B2B healthcare technology company. Cut data discrepancies by 15% through root-cause analysis, reduced ticket turnaround time by 20% with a new Kanban workflow, and ran an A/B test that increased survey completion 5x, preserving a key customer relationship.",
   },
   {
-    date: "2018 - 2020",
+    date: "01/2018 - 07/2020",
     title: "Product Engineer II",
     company: "Smiths Medical",
     description:
-      "Led product development for medical device software systems. Ensured EU regulatory compliance, preserving $90M in annual revenue.",
+      "Led development of medical device software and documentation products. Increased infusion pump manufacturing capacity by 15% through demand planning, and set product strategy that preserved GBP 70.4M in fiscal 2019 revenue by meeting new European Union standards.",
   },
 ];
 
