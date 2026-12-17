@@ -1,11 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --background: #fafafa;
-  --foreground: #171717;
-  --surface: #ffffff;
-  --text-secondary: #737373;
-  --border: #e5e5e5;
+  --background: #faf7f2;
+  --foreground: #1c1917;
+  --surface: #fffdf9;
+  --text-secondary: #6b645c;
+  --border: #e7e1d7;
   --accent: #c8522a;
   --accent-hover: #a8431f;
 }
@@ -19,6 +19,7 @@
   --color-accent: var(--accent);
   --color-accent-hover: var(--accent-hover);
   --font-sans: var(--font-dm-sans);
+  --font-serif: var(--font-fraunces);
 }
 
 body {

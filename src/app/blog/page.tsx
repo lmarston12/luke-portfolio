@@ -10,7 +10,7 @@ export default function BlogPage() {
   return (
     <section className="py-16">
       <Container width="narrow">
-        <h1 className="text-3xl sm:text-4xl font-bold text-foreground mb-3">
+        <h1 className="font-serif text-3xl sm:text-4xl font-semibold text-foreground mb-3">
           Blog
         </h1>
         <p className="text-text-secondary mb-12">
