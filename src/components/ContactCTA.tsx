@@ -30,14 +30,6 @@ export function ContactCTA() {
               >
                 LinkedIn
               </a>
-              <a
-                href={site.resume}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-3 py-3 text-sm font-medium text-text-secondary hover:text-foreground transition-colors"
-              >
-                Resume
-              </a>
             </div>
           </div>
         </FadeIn>

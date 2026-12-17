@@ -36,14 +36,6 @@ export function Nav() {
             );
           })}
           <a
-            href={site.resume}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-sm font-medium text-text-secondary hover:text-foreground transition-colors"
-          >
-            Resume
-          </a>
-          <a
             href={`mailto:${site.email}`}
             className="hidden sm:inline-block text-sm font-medium bg-foreground text-background px-4 py-2 rounded-full hover:bg-accent transition-colors"
           >
