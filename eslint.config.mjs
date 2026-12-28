@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Unused local dev launcher, CommonJS by design.
+    "start-dev.js",
   ]),
 ]);
 
