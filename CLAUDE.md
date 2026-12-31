@@ -32,3 +32,11 @@ Next.js 16 (App Router), React 19, Tailwind CSS v4, framer-motion, MDX case stud
 ## Workflow
 - Develop on a feature branch, one commit per logical change, push to GitHub, review on a Vercel preview before merging to main.
 - Update this file when design or content decisions change.
+
+## Card rewards advisor case study
+- Always state: households are invented, not financial advice, not affiliated with any card issuer, and the date the results are as of (Dec 31, 2026).
+- No live app link and no link to its private code repo.
+- Numbers come from Luke's write-up. Change them only when Luke gives new results.
+
+## Videos
+- Self-hosted MP4 (H.264) in `public/videos/`, under 25 MB, shown with `<DemoVideo name="..." label="..." />`. It renders nothing if the file is missing.

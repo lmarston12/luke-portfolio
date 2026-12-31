@@ -1,0 +1,62 @@
+---
+title: "Card Rewards Advisor Agent"
+slug: card-rewards-advisor
+company: Side Project
+role: Builder
+date: "2026"
+category: AI Product
+summary: "Advisors need to know which card each client should use. This agent answers over one well-known card from each of four issuers, and six invented households."
+metrics:
+  - value: "30 of 31"
+    label: "Correct overall (target 85%+)"
+  - value: "24 of 24"
+    label: "Math exactly right (target 100%)"
+  - value: "1"
+    label: "Confident wrong answer (target 0)"
+featured: true
+order: 2
+---
+
+*The six households are invented. This is not financial advice and is not affiliated with any card issuer. Results are as of Dec 31, 2026. Card terms are as of Dec 30 and may change.*
+
+<DemoVideo name="card-rewards-advisor" label="Screen recording of the card rewards advisor agent" />
+
+## The Problem
+
+Advisors need to know which card each client should use. This agent answers over one well-known card from each of four issuers, and six invented households.
+
+## What I Built
+
+- **Model:** reads the question, picks a tool and writes the answer.
+- **Python:** does all the math, using only rates I checked against the issuer’s own words.
+- **Checker:** rejects dollar figures and links the math did not return.
+
+## Evaluating the Agent
+
+I owned the evals: I set the targets, approved all 31 questions, ran them, and fixed the failures they exposed.
+
+## The Outcome
+
+<ResultsTable>
+  <thead>
+    <tr><th>Measure</th><th>Target</th><th>First run</th><th>After fixes</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Math exactly right</td><td>100%</td><td>24 of 24</td><td>24 of 24</td></tr>
+    <tr><td>Correct overall</td><td>85%+</td><td>29 of 31</td><td>30 of 31</td></tr>
+    <tr><td>Confident wrong answers</td><td>0</td><td>2</td><td>1</td></tr>
+  </tbody>
+</ResultsTable>
+
+31 questions, mostly drafted by Claude, all manually approved by me. Fixes targeted known failures. 2 of 2 new questions were correct.
+
+## Choices and Tradeoffs
+
+- **Code does the math.** Testable, but limited to what the tools cover.
+- **Points earned only.** No fees, credits or bonuses yet.
+- **One point value (1.25 cents).** Simple, but programs differ.
+
+## What I Would Do Next
+
+1. Add fees, credits and bonuses.
+2. Value each points program separately, then test with real advisors.
