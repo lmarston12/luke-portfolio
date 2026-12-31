@@ -4,10 +4,14 @@ import { getCaseStudy, getAllSlugs } from "@/lib/mdx";
 import { CaseStudyLayout } from "@/components/CaseStudyLayout";
 import { MetricGrid } from "@/components/MetricGrid";
 import { Callout } from "@/components/Callout";
+import { DemoVideo } from "@/components/DemoVideo";
+import { ResultsTable } from "@/components/ResultsTable";
 
 const components = {
   MetricGrid,
   Callout,
+  DemoVideo,
+  ResultsTable,
 };
 
 export function generateStaticParams() {
